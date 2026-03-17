@@ -1,0 +1,4 @@
+find("tag") → holt das Element (Struktur)
+.text       → holt den Inhalt (Text)
+.get("x")   → holt Attribute (z.B. src, href)
+
